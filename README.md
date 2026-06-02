@@ -12,9 +12,11 @@ My focus is on building **full-stack LLM-powered applications** — RAG pipeline
 
 ### 🚀 What I've Built
 
-- 🧠 **[Lumi](https://lumi-wine-gamma.vercel.app/)** — RAG-powered PDF agent with page-level citations, ChromaDB vector store, and real-time streaming responses
-- 💡 **[Explainify](https://explainify-drab.vercel.app/)** — Adaptive AI explainer that tailors any concept to Kid / Student / Expert level using multi-turn Gemini prompt chains
-- 📊 **[Churn Prediction + Agentic Retention](https://churn-prediction-web.streamlit.app)** — ML model (ROC-AUC: 0.9037) + 3-node LangGraph pipeline with Groq LLM for real-time retention strategy generation
+- ⚙️ **[Agent Forge](https://agent-forge-zeta.vercel.app)** — Multi-agent AI system designer with a 3-stage async LLM pipeline, live workflow visualization, LangGraph-style code generation, and multi-provider orchestration using Gemini, Groq, and Anthropic
+
+- 🧠 **[Lumi](https://lumi-wine-gamma.vercel.app/)** — RAG-powered PDF intelligence agent with page-level citations, ChromaDB vector retrieval, semantic search, FastAPI backend, and real-time streaming responses using Gemini
+
+- 📊 **[Churn Prediction + Agentic Retention](https://churn-prediction-web.streamlit.app)** — ML model (ROC-AUC: 0.9037) + 3-node LangGraph pipeline with Groq LLM for conversational retention strategy generation and semantic intervention retrieval
 
 ---
 
