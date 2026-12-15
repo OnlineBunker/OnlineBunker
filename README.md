@@ -1,59 +1,48 @@
-# 💫 About Me
+# Yash Dhankhar
 
-## 👋 Hey, I'm Yash Dhankhar
-
-> *First-year CS & AI student building production-grade GenAI apps — not just learning, shipping.*
-
-I'm a **Generative AI developer** from New Delhi, currently pursuing B.Tech in Computer Science & AI at Newton School of Technology, Rishihood University (2024–2028).
-
-My focus is on building **full-stack LLM-powered applications** — RAG pipelines, agentic systems, and prompt-engineered products that go from idea to deployed URL.
+**Full-Stack GenAI Engineer · Python, TypeScript, LangGraph · Open-Source Contributor**  
+CS & AI @ Newton School of Technology, Rishihood University (2024–2028) · New Delhi, India  
+[Portfolio](https://yash-dhankhar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yash-d-dhankhar) · [Email](mailto:yash.dhankhar06@gmail.com)
 
 ---
 
-### 🚀 What I've Built
+### Open Source Contributions — 18+ Merged PRs Across Python Projects
 
-- ⚙️ **[Agent Forge](https://agent-forge-zeta.vercel.app)** — Multi-agent AI system designer with a 3-stage async LLM pipeline, live workflow visualization, LangGraph-style code generation, and multi-provider orchestration using Gemini, Groq, and Anthropic
-
-- 🧠 **[Lumi](https://lumi-wine-gamma.vercel.app/)** — RAG-powered PDF intelligence agent with page-level citations, ChromaDB vector retrieval, semantic search, FastAPI backend, and real-time streaming responses using Gemini
-
-- 📊 **[Churn Prediction + Agentic Retention](https://churn-prediction-web.streamlit.app)** — ML model (ROC-AUC: 0.9037) + 3-node LangGraph pipeline with Groq LLM for conversational retention strategy generation and semantic intervention retrieval
-
----
-
-### 🛠️ My Stack
-
-**GenAI:** Gemini API · Groq · LangChain · LangGraph · RAG · FAISS · ChromaDB  
-**Web:** React.js · Node.js · Express.js · FastAPI · Tailwind CSS · Streamlit  
-**ML:** Scikit-learn · Pandas · NumPy · Plotly  
-**Deploy:** Vercel · Render · Streamlit Cloud
+| Project | Stars | What I Shipped |
+| --- | --- | --- |
+| **EvoScientist** (7 PRs) | 5.2k | Fixed sandbox path-handling, stream message-boundary, and attachment bugs in LLM agent tooling |
+| [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) (3 PRs) | 2.2k | Dashboard reliability fixes for the MCP memory server backing LLM agents |
+| [python-social-auth/social-core](https://github.com/python-social-auth/social-core) | 2.1k+ | Protected local `confirmed_email` field from provider profile updates |
+| [pytries/marisa-trie](https://github.com/pytries/marisa-trie) | 1.1k | Fixed NUL-character keys breaking lookup/prefix queries; added 60 regression tests |
+| [bw2/ConfigArgParse](https://github.com/bw2/ConfigArgParse) | 762 | Fixed quoted TOML section selection |
+| [Erotemic/ubelt](https://github.com/Erotemic/ubelt) | 740 | Fixed cycle-chunk padding for one-shot iterators |
+| [dgilland/cacheout](https://github.com/dgilland/cacheout) | 436 | Fixed two LFU eviction-bookkeeping bugs |
+| [keis/base58](https://github.com/keis/base58) | 189 | Fixed trailing-space digits in custom alphabets |
 
 ---
 
-### 🎯 Currently
+### Selected Projects
 
-- 📚 Studying @ Newton School of Technology
-- 🔭 Building AI products that solve real problems
-- 🏆 National Yoga Champion · NDA-153 Recommended · National Baseball Player
-- 📬 Open to **GenAI internship opportunities** — reach me at yash.dhankhar06@gmail.com
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/yash_d_dhankhar) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yash-d-dhankhar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yash.dhankhar06@gmail.com) 
-
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat&logo=anaconda&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![Three js](https://img.shields.io/badge/threejs-black?style=flat&logo=three.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=OnlineBunker&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=OnlineBunker&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=OnlineBunker&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=OnlineBunker&theme=radical&no-frame=true&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- **[Agent Forge](https://github.com/OnlineBunker/agent-forge)** — *Multi-Agent Systems Compiler (1st / 20+ teams, CodeSpire Hackathon)*  
+  Compiles plain-English workflows into a validated IR (`spec.json`) targeting **LangGraph, CrewAI, OpenAI Agents SDK, and Google ADK**, with Pydantic v2 + BFS graph-reachability checks, AST/isomorphism verification, isolated `python -I` dry-runs over SSE, and runnable `pytest` project exports. Raised spec-to-code isomorphism from **0% → 100%** on a 30-prompt multi-domain benchmark.
+- **[Lumi](https://github.com/OnlineBunker/lumi)** — *RAG-Powered PDF Q&A Agent*  
+  FastAPI + PyMuPDF + Gemini embeddings + NumPy vector store + React SSE streaming with page-level citations. On a 60-question auto-graded eval: **90.0% top-3 retrieval hit rate**, **95.0% accuracy** (vs. 20.0% without retrieval), **0/60 hallucinations**, 4.4s median latency.
+- **[Face Liveness Detection](https://github.com/OnlineBunker/browser-face-liveness-electron)** — *On-Device Anti-Spoofing (Electron + ONNX Runtime Web)*  
+  YuNet + INT8-quantized MiniFASNet (**0.82 MiB** combined) running 100% locally in WebAssembly—**~37 ms/frame** on M3 Mac, matching upstream Python reference outputs to 4 decimal places.
 
 ---
-[![](https://komarev.com/ghpvc/?username=OnlineBunker&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Experience
+
+- **App Development Intern, Trueiimage Creations** *(Jul 2026 – Present)* — Built a 260+ record temple-tourism platform in Next.js 15, React 19, TypeScript, and Tailwind with 8-language support and **1,600+ Vitest tests** + automated lint/budget checks.
+- **ML & IoT Research Intern, Rishihood University** *(Dec 2025 – Jan 2026)* — Built a MicroPython ultrasonic sensor pipeline cutting food-waste monitoring lag by **40%**, and trained classifiers identifying **25% lower-waste** windows.
+
+---
+
+### Core Stack
+
+- **Languages:** Python, TypeScript, JavaScript (ES6+), SQL
+- **GenAI & ML:** LangGraph, RAG Pipelines, LLM Evaluation, Gemini / OpenAI / Anthropic / Groq APIs, ONNX Runtime Web, Scikit-learn, NumPy, Pandas
+- **Web & Testing:** Next.js, React, FastAPI, Node.js, Electron, SSE, Docker, `pytest`, Vitest, GitHub Actions
+
+*Outside code: CodeSpire Hackathon Winner · NDA-153 Recommended (AIR 500, top ~0.1%) · National Yoga Champion · National-level Baseball player.*
