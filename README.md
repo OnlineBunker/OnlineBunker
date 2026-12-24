@@ -6,7 +6,7 @@ CS & AI @ Newton School of Technology, Rishihood University (2024–2028) · New
 
 ---
 
-### Open Source Contributions — 30 Merged PRs Across Python Projects
+### Open Source Contributions — 31 Merged PRs Across Python Projects
 
 | Project | Stars | What I Shipped |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ CS & AI @ Newton School of Technology, Rishihood University (2024–2028) · New
 | [Erotemic/ubelt](https://github.com/Erotemic/ubelt) | 740 | Fixed cycle-chunk padding for one-shot iterators |
 | [dgilland/cacheout](https://github.com/dgilland/cacheout) | 436 | Fixed two LFU eviction-bookkeeping bugs |
 | [keis/base58](https://github.com/keis/base58) | 189 | Fixed trailing-space digits in custom alphabets |
-| [ML4SCI/DeepLense-AI-Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist) | 49 | Pinned an untested tolerance floor in the lens-parameter checker with two regression tests |
+| **ML4SCI/DeepLense-AI-Scientist** (2 PRs) | 49 | Pinned an untested tolerance floor in the lens-parameter checker, and three calibration boundary tests found by mutation testing |
 
 ---
 
