@@ -6,7 +6,7 @@ CS & AI @ Newton School of Technology, Rishihood University (2024–2028) · New
 
 ---
 
-### Open Source Contributions — 32 Merged PRs Across Python Projects
+### Open Source Contributions — 34 Merged PRs Across Python Projects
 
 | Project | Stars | What I Shipped |
 | --- | --- | --- |
